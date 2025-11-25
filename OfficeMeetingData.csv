@@ -1,0 +1,101 @@
+MeetingID,Date,Department,Topic,PresenterName,Duration(min),Participants,MeetingType,OutcomeStatus,ImportanceLevel
+M001,2025-07-23,Admin,Marketing Strategy,Bilal Zafar,38,11,Online,Follow-up Needed,Low
+M002,2025-06-20,Finance,Expense Review,Salman Ahmed,63,10,In-person,Follow-up Needed,High
+M003,2025-08-05,HR,Training Session,Salman Ahmed,120,7,Online,Pending,High
+M004,2025-05-03,Marketing,System Upgrade,Ahmed Raza,112,13,Online,Follow-up Needed,Medium
+M005,2025-06-18,IT,Website Redesign,Zainab Farooq,60,5,In-person,Follow-up Needed,Medium
+M006,2025-02-23,HR,Policy Review,Usman Iqbal,114,6,In-person,Pending,Low
+M007,2025-10-22,IT,Performance Audit,Tariq Mehmood,90,5,Online,Completed,Medium
+M008,2025-10-28,IT,Recruitment Drive,Zainab Farooq,38,7,In-person,Follow-up Needed,Low
+M009,2025-01-09,HR,Website Redesign,Ahmed Raza,90,8,In-person,Follow-up Needed,Low
+M010,2025-04-12,Sales,Performance Audit,Salman Ahmed,93,14,Online,Follow-up Needed,Low
+M011,2025-01-23,Finance,Recruitment Drive,Bilal Zafar,54,15,Online,Completed,High
+M012,2025-04-17,Marketing,System Upgrade,Fatima Ali,77,11,Online,Completed,High
+M013,2025-07-19,Operations,Budget Planning,Fatima Ali,104,4,In-person,Follow-up Needed,Low
+M014,2025-05-05,Finance,Recruitment Drive,Salman Ahmed,68,13,In-person,Follow-up Needed,High
+M015,2025-07-16,Operations,Training Session,Hira Javed,57,10,In-person,Pending,Medium
+M016,2025-09-22,Sales,System Upgrade,Ayesha Khan,23,13,Online,Follow-up Needed,Medium
+M017,2025-10-05,Sales,Software Update,Zainab Farooq,109,3,In-person,Pending,High
+M018,2025-09-06,Marketing,Client Feedback,Ayesha Khan,28,5,In-person,Completed,Low
+M019,2025-07-30,Sales,Data Migration,Nida Aslam,33,11,In-person,Completed,Low
+M020,2025-05-11,Operations,Product Launch,Ayesha Khan,30,10,In-person,Follow-up Needed,High
+M021,2025-05-02,Marketing,System Upgrade,Fatima Ali,43,5,In-person,Pending,Medium
+M022,2025-07-27,Marketing,Recruitment Drive,Ayesha Khan,44,9,In-person,Follow-up Needed,High
+M023,2025-05-22,HR,Website Redesign,Ahmed Raza,102,7,Online,Follow-up Needed,High
+M024,2025-10-21,HR,Team Building Activity,Fatima Ali,99,9,In-person,Pending,Medium
+M025,2025-05-19,Sales,Marketing Strategy,Tariq Mehmood,28,7,Online,Completed,Medium
+M026,2025-09-05,HR,Recruitment Drive,Bilal Zafar,95,8,In-person,Follow-up Needed,High
+M027,2025-01-06,HR,Expense Review,Ayesha Khan,37,9,In-person,Pending,Medium
+M028,2025-10-01,Marketing,Client Feedback,Tariq Mehmood,55,10,In-person,Completed,Low
+M029,2025-08-21,Admin,Expense Review,Bilal Zafar,90,6,In-person,Follow-up Needed,Low
+M030,2025-03-26,IT,Software Update,Fatima Ali,41,14,In-person,Completed,Low
+M031,2025-01-08,Operations,Marketing Strategy,Ayesha Khan,72,11,In-person,Pending,Medium
+M032,2025-06-26,Admin,Budget Planning,Bilal Zafar,33,13,Online,Pending,High
+M033,2025-09-13,Finance,Product Launch,Nida Aslam,97,8,In-person,Pending,High
+M034,2025-07-16,Sales,Software Update,Zainab Farooq,104,15,In-person,Completed,Low
+M035,2025-10-04,HR,Website Redesign,Fatima Ali,23,4,In-person,Follow-up Needed,High
+M036,2025-01-11,Marketing,Team Building Activity,Ayesha Khan,99,7,Online,Completed,Low
+M037,2025-09-15,Marketing,Expense Review,Tariq Mehmood,72,13,In-person,Pending,High
+M038,2025-06-23,Sales,Performance Audit,Ayesha Khan,37,13,Online,Pending,Medium
+M039,2025-06-22,Finance,Performance Audit,Nida Aslam,43,8,In-person,Completed,High
+M040,2025-03-10,Admin,Quarterly Targets,Nida Aslam,23,12,Online,Completed,Low
+M041,2025-04-22,Operations,Training Session,Ayesha Khan,90,3,In-person,Pending,Low
+M042,2025-03-08,IT,Budget Planning,Usman Iqbal,37,7,Online,Pending,High
+M043,2025-01-31,Admin,System Upgrade,Fatima Ali,108,14,In-person,Follow-up Needed,High
+M044,2025-02-13,IT,Budget Planning,Fatima Ali,36,3,Online,Pending,Medium
+M045,2025-02-11,Operations,Policy Review,Bilal Zafar,85,7,Online,Follow-up Needed,Medium
+M046,2025-03-17,Finance,Website Redesign,Nida Aslam,38,9,In-person,Pending,Medium
+M047,2025-06-02,HR,Product Launch,Ahmed Raza,17,12,In-person,Pending,High
+M048,2025-07-15,Sales,Performance Audit,Nida Aslam,77,5,In-person,Follow-up Needed,Medium
+M049,2025-02-19,Sales,Website Redesign,Usman Iqbal,76,5,Online,Completed,High
+M050,2025-06-28,Marketing,Training Session,Usman Iqbal,46,6,In-person,Follow-up Needed,High
+M051,2025-10-17,IT,Software Update,Ahmed Raza,48,10,In-person,Follow-up Needed,Medium
+M052,2025-10-24,Operations,Policy Review,Zainab Farooq,64,14,In-person,Pending,Low
+M053,2025-10-10,Marketing,Policy Review,Ahmed Raza,104,4,In-person,Follow-up Needed,Low
+M054,2025-05-03,IT,Data Migration,Usman Iqbal,27,8,Online,Pending,Low
+M055,2025-04-17,Operations,Budget Planning,Usman Iqbal,39,13,In-person,Pending,High
+M056,2025-02-03,Marketing,Software Update,Bilal Zafar,109,6,Online,Follow-up Needed,Medium
+M057,2025-02-18,HR,Training Session,Ahmed Raza,30,12,In-person,Completed,Medium
+M058,2025-04-13,HR,Recruitment Drive,Salman Ahmed,54,4,In-person,Completed,Low
+M059,2025-05-29,IT,Client Feedback,Hira Javed,100,12,In-person,Follow-up Needed,Low
+M060,2025-01-21,Admin,Client Feedback,Usman Iqbal,29,15,Online,Completed,High
+M061,2025-06-07,Finance,Budget Planning,Zainab Farooq,61,12,Online,Pending,High
+M062,2025-03-01,Admin,Data Migration,Bilal Zafar,79,3,Online,Completed,High
+M063,2025-10-08,Finance,Recruitment Drive,Hira Javed,94,8,Online,Completed,Medium
+M064,2025-04-20,Sales,System Upgrade,Bilal Zafar,26,5,In-person,Completed,Medium
+M065,2025-02-02,Admin,Performance Audit,Salman Ahmed,81,4,In-person,Pending,Low
+M066,2025-08-02,Sales,Marketing Strategy,Zainab Farooq,29,7,In-person,Follow-up Needed,Medium
+M067,2025-06-09,Admin,Data Migration,Usman Iqbal,110,9,In-person,Pending,High
+M068,2025-09-03,Admin,Product Launch,Usman Iqbal,73,9,Online,Completed,Low
+M069,2025-04-27,Operations,Team Building Activity,Salman Ahmed,97,7,Online,Follow-up Needed,Low
+M070,2025-01-09,Operations,System Upgrade,Salman Ahmed,108,13,Online,Completed,High
+M071,2025-02-05,Marketing,Policy Review,Usman Iqbal,93,11,Online,Completed,High
+M072,2025-07-25,Operations,Recruitment Drive,Fatima Ali,71,11,Online,Pending,Medium
+M073,2025-08-31,Sales,Recruitment Drive,Bilal Zafar,34,12,In-person,Follow-up Needed,Low
+M074,2025-09-30,Operations,Expense Review,Ahmed Raza,41,13,Online,Follow-up Needed,Low
+M075,2025-08-06,HR,Marketing Strategy,Fatima Ali,100,9,Online,Pending,Medium
+M076,2025-06-03,Sales,Product Launch,Ayesha Khan,104,14,In-person,Pending,Low
+M077,2025-01-21,Finance,Recruitment Drive,Usman Iqbal,107,15,Online,Pending,High
+M078,2025-03-30,Marketing,System Upgrade,Zainab Farooq,39,10,Online,Completed,Low
+M079,2025-01-21,Marketing,Software Update,Tariq Mehmood,58,9,In-person,Completed,Medium
+M080,2025-01-12,Sales,Training Session,Nida Aslam,56,15,Online,Follow-up Needed,Medium
+M081,2025-09-25,Operations,Quarterly Targets,Ahmed Raza,104,6,Online,Pending,Medium
+M082,2025-02-10,HR,Website Redesign,Salman Ahmed,38,5,In-person,Follow-up Needed,Medium
+M083,2025-02-02,Admin,Data Migration,Salman Ahmed,25,10,In-person,Follow-up Needed,High
+M084,2025-07-05,IT,Performance Audit,Zainab Farooq,98,14,Online,Pending,Medium
+M085,2025-02-16,Admin,Website Redesign,Ahmed Raza,73,12,In-person,Follow-up Needed,Low
+M086,2025-10-23,HR,Website Redesign,Tariq Mehmood,20,8,In-person,Follow-up Needed,Medium
+M087,2025-09-19,IT,Training Session,Zainab Farooq,25,10,In-person,Pending,Medium
+M088,2025-01-25,Admin,Software Update,Usman Iqbal,18,15,In-person,Follow-up Needed,Medium
+M089,2025-04-03,Finance,Performance Audit,Hira Javed,112,14,In-person,Completed,Low
+M090,2025-04-09,Finance,Budget Planning,Salman Ahmed,54,4,Online,Pending,High
+M091,2025-04-05,Sales,Quarterly Targets,Ahmed Raza,116,6,Online,Follow-up Needed,Medium
+M092,2025-02-26,Finance,Marketing Strategy,Fatima Ali,87,5,Online,Follow-up Needed,High
+M093,2025-05-22,Marketing,Marketing Strategy,Tariq Mehmood,46,9,Online,Follow-up Needed,Medium
+M094,2025-05-09,Sales,System Upgrade,Tariq Mehmood,94,4,In-person,Completed,Low
+M095,2025-06-15,HR,Budget Planning,Bilal Zafar,46,14,In-person,Follow-up Needed,Low
+M096,2025-02-09,Finance,Budget Planning,Fatima Ali,105,15,Online,Follow-up Needed,Medium
+M097,2025-05-09,Marketing,Budget Planning,Salman Ahmed,29,14,In-person,Pending,High
+M098,2025-05-17,Operations,Software Update,Zainab Farooq,118,3,Online,Pending,Low
+M099,2025-08-14,Finance,Budget Planning,Zainab Farooq,89,3,Online,Pending,High
+M100,2025-04-09,HR,Policy Review,Bilal Zafar,85,15,In-person,Completed,Low
